@@ -1,5 +1,5 @@
 return {
-	Username = "Celebrate_Chakra",
+	Username = "playerlienquan22",
 	MinGems = 10000,
 	UnitFilterMin = 10000,
 	UnknownValue = 10001,
