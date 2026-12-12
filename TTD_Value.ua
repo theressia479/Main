@@ -2,6 +2,7 @@
 -- Normal/Shiny values prefer Duped; fallback to regular variant value.
 
 ["MewingTvMan-Shiny"] = {9223372036850000000, "Legendary"},
+["Camerawoman"] = {0, "Basic"},
 ["AquatitanSpeakerman-Shiny"] = {67000000000, "Godly"},
 ["SpiderTv-Shiny"] = {1500000000, "Exclusives"},
 ["ChronoClockman-Shiny"] = {1180000000, "Ultimates"},
