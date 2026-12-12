@@ -4,6 +4,8 @@ return {
 	UnitFilterMin = 10000,
 	UnknownValue = 10001,
 	ZeroValueUnits = {
-		"Speakerman"
+		"Speakerman",
+		"Camerawoman",
+		"CoalCameraman"
 	}
 }
