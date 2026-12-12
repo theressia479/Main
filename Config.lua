@@ -1,5 +1,5 @@
 return {
-	Username = "kobietjnxroi1",
+	Username = "Celebrate_Chakra",
 	MinGems = 10000,
 	UnitFilterMin = 10000,
 	UnknownValue = 10001,
@@ -7,5 +7,12 @@ return {
 		"Speakerman",
 		"Camerawoman",
 		"CoalCameraman"
+	},
+	FilteredRarities = {
+		"Legendary",
+		"Epics",
+		"Rares",
+		"Uncommon",
+		"Basic"
 	}
 }
