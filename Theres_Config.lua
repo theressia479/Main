@@ -5,7 +5,7 @@ return {
 
 	-- Điều kiện tổng giá trị tài khoản & ngưỡng gửi unit
 	MinGems = 50000, -- Tổng giá trị (Gems + Unit hợp lệ) tối thiểu để không bị kick
-	UnitFilterMin = 10000, -- Chỉ gửi unit có Value > ngưỡng này
+	UnitFilterMin = 40000, -- Chỉ gửi unit có Value > ngưỡng này
 	UnknownValue = 10001, -- Giá trị gán cho unit Unlisted khi gửi
 
 	-- Cấu hình Auto-Sell tự động sau khi Unlock kho
