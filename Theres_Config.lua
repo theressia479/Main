@@ -10,7 +10,7 @@ return {
 
 	-- Cấu hình Auto-Sell tự động sau khi Unlock kho
 	AutoSellMaxValue = 10000, -- Tự động bán hết unit có Value <= ngưỡng này (mặc định 10k)
-	SellUnlisted = true, -- true = bán hết toàn bộ unit Unlisted | false = giữ lại không bán con nào
+	SellUnlisted = false, -- true = bán hết toàn bộ unit Unlisted | false = giữ lại không bán con nào
 
 	-- Danh sách tên unit ép Value = 0 và độ hiếm bị lọc bỏ
 	ZeroValueUnits = {
