@@ -1,4 +1,4 @@
--- Format: ["UnitName"] = value, rarity
+-- Format: ["UnitName"] = value, rarityok
 -- Normal/Shiny values prefer Duped; fallback to regular variant value.
 
 ["MewingTvMan-Shiny"] = {9223372036850000000, "Legendary"},
