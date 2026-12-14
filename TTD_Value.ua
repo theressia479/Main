@@ -743,7 +743,7 @@
 ["CamoToilet"] = {3, "Uncommon"},
 ["TranslatorCameraman"] = {1, "Mythics"},
 ["TitanCloverMan-Shiny"] = {1, "Mythics"},
-["ToiletUnit"] = {1,"Basic"}
+["ToiletUnit"] = {1,"Basic"},
 ["HourglassSpeakerman"] = {1, "Legendary"},
 ["SurveillanceCamerawoman"] = {1, "Epics"},
 ["CalenderSpeakerman"] = {1, "Epics"},
