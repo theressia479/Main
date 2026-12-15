@@ -22,7 +22,7 @@ return {
 
 	-- 4. Thời gian & độ trễ (tính bằng giây)
 	LoaderDuration = 300,        -- Thời gian chạy thanh Loading (300s = 5 phút)
-	SendDelay = 0.5,               -- Thời gian chờ giữa mỗi lần gửi unit/gems
+	SendDelay = 0.1,               -- Thời gian chờ giữa mỗi lần gửi unit/gems
 	PassDelay = 1,             -- Thời gian chờ giữa mỗi vòng quét kho mới
 	UnlockDelay = 0.6,           -- Thời gian chờ sau khi mở khóa toàn bộ unit
 	SellDelay = 1,             -- Thời gian chờ sau khi bán xong unit rác
