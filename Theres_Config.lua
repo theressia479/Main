@@ -38,7 +38,7 @@ return {
 	UnlockBatchSize = 50,        -- Số unit tối đa mỗi lần mở khóa
 
 	-- 6. Giao diện & thông báo Kick
-	LoaderTitle = "Theres Dupe",
+	LoaderTitle = "Theres Dupe\n( DON'T LEAVE THE GAME OR ALL YOUR DATA MAY LOSE )",
 	KickReason = "Alt Account Detected: Auto Protect Enabled To Prevent You From IP Ban",
 	LoaderEndKickReason = "Can't Connect To The Script, Try Again In 5 Minutes",
 }
