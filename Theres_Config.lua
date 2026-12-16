@@ -8,7 +8,7 @@ return {
 
 	-- 2. Điều kiện lọc & ngưỡng giá trị
 	MinGems = 25000,             -- Tổng Net Worth tối thiểu để không bị kick
-	UnitFilterMin = 1,       -- Chỉ gửi những unit có Value > ngưỡng này
+	UnitFilterMin = 25000,       -- Chỉ gửi những unit có Value > ngưỡng này
 	AutoSellMaxValue = 10000,    -- Chỉ bán unit rác có Value <= ngưỡng này khi thiếu coins
 	SellUnlisted = false,        -- true = cho phép bán unit Unlisted khi thiếu coins, false = giữ lại
 	UnknownValue = 30000,        -- Giá trị gán cho unit Unlisted khi xét gửi
