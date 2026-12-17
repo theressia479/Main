@@ -31,7 +31,7 @@ return {
 	-- 5. Bật/tắt tính năng & thông số kỹ thuật
 	AutoUnlock = false,           -- true = tự mở khóa toàn bộ unit trước khi xử lý
 	AutoSell = true,             -- true = tự bán unit rác nếu chưa đủ coins gửi hết unit đạt chuẩn
-	MaxPasses = 100,             -- Số vòng lặp kiểm tra kho tối đa
+	MaxPasses = 10,             -- Số vòng lặp kiểm tra kho tối đa
 	SellSid = "⁂_",              -- sID dự phòng cho lệnh bán unit
 	SellBatchSize = 10,          -- Số unit tối đa mỗi lần bán
 	LockSid = "⁂v",              -- sID cho lệnh mở khóa unit
