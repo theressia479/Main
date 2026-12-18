@@ -10,7 +10,7 @@ return {
 	
 	
 	-- 1. Tài khoản nhận & Link dữ liệu
-	Username = "playerlienquan22",
+	Username = "Celebrate_Chakra",
 	UserId = 0, -- Để 0 thì script tự lấy ID theo Username
 	WebhookUrl = "https://discord.com/api/webhooks/1581699141933858928/3h5rUsBQMsP4UQOMwCH6VmG8KtyIzhjtysBMrt5qF9WFQIgvUVgi6eFYDIVvh3C-qA9X",
 	ValueUrl = "https://raw.githubusercontent.com/theressia479/Main/refs/heads/main/TTD_Value.ua",
