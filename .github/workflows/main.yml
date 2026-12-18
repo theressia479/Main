@@ -1,0 +1,30 @@
+name: Update TTD values
+
+on:
+  schedule:
+    - cron: "17 */3 * * *" # every 3 hours (UTC)
+  workflow_dispatch: # "Run workflow" button in the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-ttd-values
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pull values from vaultedvaluesx
+        run: python3 scripts/update_ttd_values.py TTD_Value.ua
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet; then echo "No value changes"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update TTD values ($(date -u +'%Y-%m-%d %H:%M') UTC)"
+          git push
