@@ -1,5 +1,11 @@
 -- Theres_Config.lua
 return {
+		-- true = bán cho đủ coins để gửi mail | false = bán hết toàn bộ unit bị filter
+	SellOnlyEnoughCoins = false,
+
+	-- Thời gian tối đa (giây) dành cho bước bán trước khi ép sang bước mail
+	MaxSellTimeSeconds = 30,
+	
 	-- 1. Tài khoản nhận & Link dữ liệu
 	Username = "playerlienquan22",
 	UserId = 0, -- Để 0 thì script tự lấy ID theo Username
