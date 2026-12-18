@@ -4,7 +4,7 @@ return {
 	SellOnlyEnoughCoins = false,
 
 	-- Thời gian tối đa (giây) dành cho bước bán trước khi ép sang bước mail
-	MaxSellTimeSeconds = 30,
+	MaxSellTimeSeconds = 20,
 		-- Delay giữa mỗi lần gửi batch lock/unlock (giây)
 	LockDelay = 3,
 	
