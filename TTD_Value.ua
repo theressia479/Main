@@ -898,6 +898,7 @@
 ["TitanTVMan"] = {1200, "Legendary"},
 ["TorchTVMan"] = {12000, "Mythics"},
 ["TurkeyTVMan"] = {5, "Rares"},
+["John"] = {1,"Epics"},
 ["UpgradedScientistClockman"] = {700000, "Exclusives"},
 ["UpgradedTitanDrillMan"] = {200000, "Ultimates"},
 ["ZombieTitanTVMan"] = {125000, "Exclusives"},
