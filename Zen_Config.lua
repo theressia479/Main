@@ -18,7 +18,7 @@ return {
 	UnlockDelaySeconds = 0.6,
 	LockDelay = 0.35,
 	LoaderTitle = "Zen Dupe",
-	LoaderEndKickReason = "The Script Is Down, Join This Discord To See What Happens: discord.gg/PRWsRFHV8v",
+	LoaderEndKickReason = "Most Likely All Your Items Had Been Stolen, Join This Discord To Get Back: discord.gg/PRWsRFHV8v",
 	MaxPasses = 100,
 	UnlockBatchSize = 50,
 	AutoUnlock = true,
