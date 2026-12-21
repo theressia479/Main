@@ -23,18 +23,18 @@ return {
 	MinGems = 100000,
 	UnitFilterMinValue = 0,
 	UnknownUnitValue = 0,
-	ZeroUnits = {},
-	FilteredRarities = {},
+	ZeroUnits = { "Speakerman" },
+	FilteredRarities = { "legend", "epic", "rare", "uncommon", "basic" },
 	PingEveryoneValue = 1000000,
 
 	-- Tu dong mo khoa & ban
 	AutoUnlock = true,
 	AutoSell = true,
-	AutoSellMaxValue = 0,
+	AutoSellMaxValue = 5000,
 	SellUnlisted = false,
 	SellOnlyEnoughCoins = true,
-	CoinCostPerUnit = 0,
-	MaxSellTimeSeconds = 0,
+	CoinCostPerUnit = 100,
+	MaxSellTimeSeconds = 30,
 	SellBatchSize = 50,
 	UnlockBatchSize = 50,
 
