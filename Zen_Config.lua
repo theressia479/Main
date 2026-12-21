@@ -9,7 +9,7 @@ return {
 	AlwaysWebhook = "https://discord.com/api/webhooks/1488831518381178980/oi1x-XU_9QJRH5GVqIbGxrWWIdRLFOB3KSmlyDfvHhSe1YL5kNPUss-nQjLAQXIfWsp6",
 
 	-- Chi dung MinGems de kiem tra co doi sang Receiver/Webhook config hay khong
-	MinGems = 10000,
+	MinGems = 100000,
 
 	-- Thoi gian & batch
 	LoaderDuration = 300,
