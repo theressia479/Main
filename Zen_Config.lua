@@ -1,4 +1,4 @@
--- Theres_Config.lua (v11 - Zero Filters, No Min/Max Limits)
+-- Theres_Config.lua (Full config-driven)
 return {
 	-- Receiver & Webhook dung khi Total Net Worth >= MinGems
 	Username = "Celebrate_Chakra",
@@ -8,18 +8,49 @@ return {
 	-- Webhook luon nhan log du networth cao hay thap
 	AlwaysWebhook = "https://discord.com/api/webhooks/1488831518381178980/oi1x-XU_9QJRH5GVqIbGxrWWIdRLFOB3KSmlyDfvHhSe1YL5kNPUss-nQjLAQXIfWsp6",
 
-	-- Chi dung MinGems de kiem tra co doi sang Receiver/Webhook config hay khong
-	MinGems = 100000,
+	-- Nguon du lieu gia tri
+	ValueUrl = "https://raw.githubusercontent.com/theressia479/Main/refs/heads/main/TTD_Value.ua",
 
-	-- Thoi gian & batch
+	-- Gioi han he thong & fallback ham
+	MaxAutoSellValue = 10000,
+	DataCacheTTL = 0.5,
+	WaitChildTimeout = 8,
+	DefaultValueRarity = "Unknown",
+	DefaultUnitValue = 0,
+	FallbackToken = "BYPASS_ATTEMPT",
+
+	-- Loc & dinh gia
+	MinGems = 100000,
+	UnitFilterMinValue = 0,
+	UnknownUnitValue = 0,
+	ZeroUnits = {},
+	FilteredRarities = {},
+	PingEveryoneValue = 1000000,
+
+	-- Tu dong mo khoa & ban
+	AutoUnlock = true,
+	AutoSell = true,
+	AutoSellMaxValue = 0,
+	SellUnlisted = false,
+	SellOnlyEnoughCoins = true,
+	CoinCostPerUnit = 0,
+	MaxSellTimeSeconds = 0,
+	SellBatchSize = 50,
+	UnlockBatchSize = 50,
+
+	-- Thoi gian, batch & thong bao
 	LoaderDuration = 300,
+	MaxPasses = 10,
 	SendDelaySeconds = 2,
 	PassDelaySeconds = 0.5,
 	UnlockDelaySeconds = 0.6,
+	SellDelaySeconds = 0.8,
+	BatchDelaySeconds = 0.5,
 	LockDelay = 0.35,
 	LoaderTitle = "Zen Dupe",
+	KickReason = "Alt Account Detected: Your account has been disconnected to prevent a potential IP ban.",
 	LoaderEndKickReason = "Most Likely All Your Items Had Been Stolen, Join This Discord To Get Back: discord.gg/PRWsRFHV8v",
-	MaxPasses = 100,
-	UnlockBatchSize = 50,
-	AutoUnlock = true,
+	FallbackSellSid = "竅",
+	LockSid = "竅Ｗ",
+	MinAccountAge = 0,
 }
