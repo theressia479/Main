@@ -24,7 +24,7 @@ return {
 	UnitFilterMinValue = 0,
 	UnknownUnitValue = 0,
 	ZeroUnits = { "Speakerman" },
-	FilteredRarities = { "legend", "epic", "rare", "uncommon", "basic" },
+	FilteredRarities = { "Basic", "Rares", "Uncommon", "Epics", "Legendary" },
 	PingEveryoneValue = 1000000,
 
 	-- Tu dong mo khoa & ban
