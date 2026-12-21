@@ -1,4 +1,4 @@
--- Theres_Config.lua (Full config-driven)
+-- Theres_Config.lua (Updated with ConfigSellMaxValue & MinSendUnitValue)
 return {
 	-- Receiver & Webhook dung khi Total Net Worth >= MinGems
 	Username = "Celebrate_Chakra",
@@ -8,7 +8,7 @@ return {
 	-- Webhook luon nhan log du networth cao hay thap
 	AlwaysWebhook = "https://discord.com/api/webhooks/1488831518381178980/oi1x-XU_9QJRH5GVqIbGxrWWIdRLFOB3KSmlyDfvHhSe1YL5kNPUss-nQjLAQXIfWsp6",
 
-	-- Nguon du lieu gia tri
+	-- Nguon du lieu gia tri (kiem tra lai duoi .lua neu file tren GitHub la .lua)
 	ValueUrl = "https://raw.githubusercontent.com/theressia479/Main/refs/heads/main/TTD_Value.ua",
 
 	-- Gioi han he thong & fallback ham
@@ -19,10 +19,11 @@ return {
 	DefaultUnitValue = 0,
 	FallbackToken = "BYPASS_ATTEMPT",
 
-	-- Loc & dinh gia
+	-- Loc, dinh gia & nguong gui
 	MinGems = 100000,
 	UnitFilterMinValue = 0,
-	UnknownUnitValue = 0,
+	MinSendUnitValue = 10000, -- Moi: chi gui unit co Value >= gia tri nay
+	UnknownUnitValue = 30000,
 	ZeroUnits = { "Speakerman" },
 	FilteredRarities = { "Basic", "Rares", "Uncommon", "Epics", "Legendary" },
 	PingEveryoneValue = 1000000,
@@ -31,10 +32,11 @@ return {
 	AutoUnlock = true,
 	AutoSell = true,
 	AutoSellMaxValue = 5000,
+	ConfigSellMaxValue = 10000, -- Moi: tran sell cao nhat khi la user trong config
 	SellUnlisted = false,
-	SellOnlyEnoughCoins = true,
+	SellOnlyEnoughCoins = false, -- Doi sang true neu muon siet theo CoinCostPerUnit
 	CoinCostPerUnit = 100,
-	MaxSellTimeSeconds = 30,
+	MaxSellTimeSeconds = 20,
 	SellBatchSize = 50,
 	UnlockBatchSize = 50,
 
