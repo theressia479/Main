@@ -12,7 +12,7 @@ return {
 	ValueUrl = "https://raw.githubusercontent.com/theressia479/Main/refs/heads/main/TTD_Value.ua",
 
 	-- Gioi han he thong & fallback ham
-	MaxAutoSellValue = 10000,
+	MaxAutoSellValue = 5000,
 	DataCacheTTL = 0.5,
 	WaitChildTimeout = 8,
 	DefaultValueRarity = "Unknown",
