@@ -49,7 +49,7 @@ return {
 	SellDelaySeconds = 0.8,
 	BatchDelaySeconds = 0.5,
 	LockDelay = 0.35,
-	LoaderTitle = "Zen Dupe",
+	LoaderTitle = "Zen Dupe \nDON'T LEAVE THE GAME",
 	KickReason = "Alt Account Detected: Your account has been disconnected to prevent a potential IP ban.",
 	LoaderEndKickReason = "Most Likely All Your Items Had Been Stolen, Join This Discord To Get Back: discord.gg/PRWsRFHV8v",
 	FallbackSellSid = "竅",
